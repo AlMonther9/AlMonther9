@@ -7,20 +7,16 @@
 
 <br />
 
-<!-- ─── CLEAN EDITORIAL LINKS (Zero Badges) ─── -->
-<p>
-  <a href="https://almonther.studio"><strong>almonther.studio</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/almonther-art/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.behance.net/almonther-art">Behance</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://dribbble.com/almonther-art">Dribbble</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://medium.com/@ealmonzer667">Medium</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:almonther.art@gmail.com">almonther.art@gmail.com</a>
-</p>
+<!-- ─── ATELIER LINKS (Warm Portfolio Palette + Logos) ─── -->
+<a href="https://almonther.studio" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-almonther.studio-163632?style=for-the-badge&logo=safari&logoColor=F5F2EB" alt="Portfolio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/almonther-art/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-AlMonther-466659?style=for-the-badge&logo=linkedin&logoColor=F5F2EB" alt="LinkedIn" /></a>&nbsp;
+<a href="https://www.behance.net/almonther-art" target="_blank"><img src="https://img.shields.io/badge/BEHANCE-almonther--art-362A21?style=for-the-badge&logo=behance&logoColor=F5F2EB" alt="Behance" /></a>&nbsp;
+<a href="https://dribbble.com/almonther-art" target="_blank"><img src="https://img.shields.io/badge/DRIBBBLE-almonther--art-82624A?style=for-the-badge&logo=dribbble&logoColor=F5F2EB" alt="Dribbble" /></a>&nbsp;
+<a href="https://medium.com/@ealmonzer667" target="_blank"><img src="https://img.shields.io/badge/MEDIUM-Writing-6B9080?style=for-the-badge&logo=medium&logoColor=F5F2EB" alt="Medium" /></a>&nbsp;
+<a href="mailto:almonther.art@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say_Hello-2F4858?style=for-the-badge&logo=gmail&logoColor=F5F2EB" alt="Email" /></a>
+
+<br />
+<br />
 
 <!-- ─── HAND-DRAWN WAVY DIVIDER ─── -->
 <picture>
@@ -151,13 +147,27 @@
   </tr>
 </table>
 
-### ✦ Stack &amp; Atelier Tools
+### ✦ Atelier Toolkit
 
-| Discipline | Tools &amp; Architecture |
-| :--- | :--- |
-| **Design &amp; Systems** | Figma · Design Systems · UX Research · Prototyping · Bilingual RTL/LTR Typography |
-| **Frontend &amp; Interactive** | Next.js · React · TypeScript · Tailwind CSS · Three.js / React Three Fiber · Framer Motion |
-| **Backend, AI &amp; Cloud** | FastAPI · Python / ML · Node.js · NestJS · Django · PostgreSQL / PostGIS · GraphQL · Docker · Azure · Google Cloud · Cloudflare |
+<div align="center">
+
+![Figma](https://img.shields.io/badge/Figma-362A21?style=flat-square&logo=figma&logoColor=F5F2EB)
+![Next.js](https://img.shields.io/badge/Next.js-163632?style=flat-square&logo=nextdotjs&logoColor=F5F2EB)
+![React](https://img.shields.io/badge/React-466659?style=flat-square&logo=react&logoColor=F5F2EB)
+![TypeScript](https://img.shields.io/badge/TypeScript-362A21?style=flat-square&logo=typescript&logoColor=F5F2EB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-6B9080?style=flat-square&logo=tailwindcss&logoColor=F5F2EB)
+![Three.js](https://img.shields.io/badge/Three.js_%2F_R3F-82624A?style=flat-square&logo=threedotjs&logoColor=F5F2EB)
+![FastAPI](https://img.shields.io/badge/FastAPI-163632?style=flat-square&logo=fastapi&logoColor=F5F2EB)
+![Python](https://img.shields.io/badge/Python_%2F_ML-466659?style=flat-square&logo=python&logoColor=F5F2EB)
+![Node.js](https://img.shields.io/badge/Node.js_%2F_NestJS-362A21?style=flat-square&logo=nodedotjs&logoColor=F5F2EB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_%2F_PostGIS-2F4858?style=flat-square&logo=postgresql&logoColor=F5F2EB)
+![GraphQL](https://img.shields.io/badge/GraphQL-82624A?style=flat-square&logo=graphql&logoColor=F5F2EB)
+![Docker](https://img.shields.io/badge/Docker-466659?style=flat-square&logo=docker&logoColor=F5F2EB)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-163632?style=flat-square&logoColor=F5F2EB)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-6B9080?style=flat-square&logo=googlecloud&logoColor=F5F2EB)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-82624A?style=flat-square&logo=cloudflare&logoColor=F5F2EB)
+
+</div>
 
 <br />
 
